@@ -2,7 +2,7 @@
 
 ## 1. Project Overview
 
-This project presents an interactive Power BI dashboard analysing Amazon Prime Video's content library from **1929 to 2021**.
+This project presents an interactive Power BI dashboard analysing Amazon Prime Video's content library from **1920 to 2021**.
 
 The dashboard explores content distribution, ratings, genres, geographical presence, and the evolution of movies and TV shows over the decades.
 
