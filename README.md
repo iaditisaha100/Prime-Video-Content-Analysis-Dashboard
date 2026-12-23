@@ -69,3 +69,7 @@ Developed an interactive dashboard to visualise the evolution of Amazon Prime Vi
 **Domain:** Data Analytics & Business Intelligence
 
 **Tool:** Microsoft Power BI
+
+## 📸 Dashboard Preview
+
+![Prime Video Dashboard](amazon_prime_dashboard.png)
